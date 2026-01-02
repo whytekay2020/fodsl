@@ -1,0 +1,8 @@
+{
+  "name": "Friends of Diabetes Sierra Leone (FoDSL)",
+  "description": "A modern, accessible nonprofit website for FoDSL, focused on diabetes awareness, education, testing, and support services in Sierra Leone.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
